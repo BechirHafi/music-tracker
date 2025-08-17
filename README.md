@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Music Tracker
+
+A web application for tracking music listening habits via Spotify integration with analytics on top artists and songs.
+
+## Tech Stack
+
+- **Frontend**: Next.js 15, React 19, TypeScript
+- **Styling**: Tailwind CSS v4
+- **UI Components**: shadcn/ui (to be added)
+- **Testing**: Jest, React Testing Library
+- **Package Manager**: pnpm
+- **Linting**: ESLint 9
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- pnpm
+
+### Installation
+
+1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+git clone <repository-url>
+cd music-tracker
+```
+
+2. Install dependencies
+```bash
+pnpm install
+```
+
+3. Run the development server
+```bash
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `pnpm dev` - Start development server with Turbopack
+- `pnpm build` - Build for production
+- `pnpm start` - Start production server
+- `pnpm lint` - Run ESLint
+- `pnpm test` - Run tests
+- `pnpm test:watch` - Run tests in watch mode
+- `pnpm test:coverage` - Run tests with coverage report
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/          # Next.js App Router pages
+├── components/   # React components
+├── hooks/        # Custom React hooks
+├── lib/          # Utilities and configurations
+├── types/        # TypeScript type definitions
+└── utils/        # Utility functions
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Development Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See [plan.md](../plan.md) for detailed development phases and progress tracking.
 
-## Deploy on Vercel
+## Features (Planned)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- 🔐 Google OAuth authentication
+- 🎵 Spotify integration for music data
+- 📊 Analytics dashboard with top artists and songs
+- 📱 Responsive design with warm color palette
+- ⚡ Daily automatic data syncing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+This project follows conventional commit format for Git commits. Please ensure tests pass before submitting pull requests.
+
+## Phase 1 Completion ✅
+
+- [x] Next.js project with TypeScript
+- [x] pnpm package management
+- [x] Tailwind CSS v4 configuration
+- [x] ESLint 9 setup
+- [x] Git repository initialization
+- [x] Basic folder structure
+- [x] Testing framework (Jest + React Testing Library)
+- [x] Project documentation
